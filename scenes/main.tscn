@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cxb5rpoqkpy7j"]
+
+[ext_resource type="Script" uid="uid://b0pme74ihmn0h" path="res://godot/main.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://cs6rof05nojmq" path="res://godot/prompt.gd" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=1455579218]
+script = ExtResource("1_0wfyh")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1533393322]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=11479810]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 1
+text = "Prompts:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Prompt" type="Button" parent="VBoxContainer" unique_id=1105132699]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Prompt"
+script = ExtResource("1_o5qli")
+
+[node name="Shop" type="VBoxContainer" parent="." unique_id=1434139965]
+offset_left = 458.0
+offset_top = 292.0
+offset_right = 735.0
+offset_bottom = 338.0
